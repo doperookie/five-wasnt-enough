@@ -1,0 +1,1 @@
+Run python fetch_posters.py from a network-enabled computer to save poster thumbnails locally. Check all images before publishing; ensure you have permission to publish poster artwork. Upload index.html and posters to GitHub Pages. The page also attempts live Wikipedia retrieval if local JPGs are absent.
